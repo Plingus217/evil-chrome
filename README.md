@@ -1,5 +1,5 @@
 # THIS PROXY REQUIRES PYTHON TO INSTALL AND IS MACOS ONLY
-## How to install python:
+## How to install Python (MacOs):
 ### Paste the following into Terminal:
 - *curl -LsSf https://astral.sh | sh*
 - *uv python install --default*
